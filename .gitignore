@@ -3,3 +3,5 @@ lib/**/*.js
 .DS_Store
 package-lock.json
 .idea
+Thumbs.db
+desktop.ini
